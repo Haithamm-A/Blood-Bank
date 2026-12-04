@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blood Bank - Find Donor</title>
+  <meta name="color-scheme" content="light">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"><link rel="icon" type="image/x-icon" href="i2 (1).png">
+</head>
+ 
+<body class="Find-body">
+ 
+  <nav>
+    <div class="nav-container">
+      <a href="blood bank.html" class="logo">Blood Bank</a>
+      <ul>
+        <!-- ✅ أضفنا id لروابط الـ nav -->
+        <li><a href="blood bank.html" id="nav-home">Home</a></li>
+        <li><a href="about.html"      id="nav-about">About</a></li>
+        <li><a href="info.html" id="nav-info">Info</a></li>
+        <li><a href="Login.html"      id="nav-signin">Sign In</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="hero-Find">
+    <h1><span id="hero-prefix-Find">Find A </span><span id="hero-span-Find">Donor</span></h1>
+    <p id="hero-p-Find">Connecting lives in just a few clicks.</p>
+  </div>
+ 
+  <section class="form-section-Find">
+    <div class="form-card-Find">
+      <h2 id="form-title-Find">🔍 Search Donors</h2>
+      <form class="form-grid">
+        <div class="form-group-Find">
+          <label id="lbl-name">Full Name</label>
+          <input type="text" id="inp-name" placeholder="Enter your name" required>
+        </div>
+        <div class="form-group-Find">
+          <label id="lbl-qty">Quantity Needed</label>
+          <input type="number" id="inp-qty" placeholder="e.g. 2">
+        </div>
+        <div class="form-group-Find">
+          <label id="lbl-blood">Blood Type</label>
+          <select id="sel-blood" required>
+            <option value="" id="opt-blood-def">Select Blood Type</option>
+            <option>A+</option><option>A-</option>
+            <option>B+</option><option>B-</option>
+            <option>AB+</option><option>AB-</option>
+            <option>O+</option><option>O-</option>
+          </select>
+        </div>
+        <div class="form-group-Find">
+          <label id="lbl-city">City</label>
+          <select id="sel-city" required>
+            <option value="" id="opt-city-def">Select City</option>
+            <option>Cairo</option><option>Alexandria</option>
+            <option>Giza</option><option>Luxor</option>
+            <option>Aswan</option><option>Minya</option>
+            <option>Mansoura</option><option>Tanta</option>
+            <option>Zagazig</option><option>Other</option>
+          </select>
+        </div>
+        <div class="form-group-Find full-width">
+          <label id="lbl-hospital">Hospital / Location</label>
+          <input type="text" id="inp-hospital" placeholder="e.g. Kasr Al-Ainy Hospital">
+        </div>
+ 
+        <div class="form-group-Find">
+          <label id="lbl-phone">Phone Number</label>
+          <input type="tel" id="inp-phone" placeholder="01********">
+        </div>
+        <div class="form-group-Find">
+          <label id="lbl-urgency">Urgency Level</label>
+          <select id="sel-urgency">
+            <option id="opt-high">🔴 High</option>
+            <option id="opt-med">🟠 Medium</option>
+            <option id="opt-low">🟢 Low</option>
+          </select>
+        </div>
+        <div class="form-group-Find full-width">
+          <label id="lbl-notes">Additional Notes</label>
+          <textarea id="inp-notes" rows="3" placeholder="Any extra details..."></textarea>
+        </div>
+        <div class="full-width">
+          <button type="submit" class="submit-btn-Find" id="submit-btn-Find">Search Donors</button>
+        </div>
+      </form>
+    </div>
+  </section>
+ 
+ 
+  <button onclick="toggleLang()" id="lang-btn" class="lang-floating">عربي</button>
+  <script src="java.js"></script>
+</body></html>

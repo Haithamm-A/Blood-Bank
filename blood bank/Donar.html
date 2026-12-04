@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blood Bank - Donor</title>
+  <meta name="color-scheme" content="light">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"><link rel="icon" type="image/x-icon" href="i2 (1).png">
+</head>
+ 
+<body class="Donor-body">
+  <nav>
+    <div class="nav-container">
+    <a href="blood bank.html" class="logo">Blood Bank</a>
+    <ul>
+      <li><a href="blood bank.html" id="nav-home">Home</a></li>
+      <li><a href="about.html"      id="nav-about">About</a></li>
+      <li><a href="info.html"               id="nav-info">Info</a></li>
+      <li><a href="Login.html"      id="nav-signin">Sign In</a></li>
+    </ul></div>
+  </nav>
+ 
+  <div class="hero">
+    <h1>
+  <span id="hero-prefix">Become a </span>
+  <span id="hero-span">Donor</span>
+</h1>
+    <p id="hero-p">Register your information to join our donor community and help save lives. Your details will be used to connect you with patients in need.</p>
+  </div>
+ 
+  <section class="form-section">
+    <div class="form-card">
+      <h2 id="form-title">🩸 Donor Form</h2>
+      <div class="form-group">
+        <div>
+          <label id="lbl-name">Full Name</label>
+          <input type="text" id="inp-name" placeholder="Enter your name" required />
+        </div>
+        <div>
+          <label id="lbl-age">Age</label>
+          <input type="number" id="inp-age" placeholder="18 – 60" required />
+        </div>
+        <div>
+          <label id="lbl-gender">Gender</label>
+          <select id="sel-gender" required>
+            <option value="" id="opt-gender-default">Select Gender</option>
+            <option id="opt-male">Male</option>
+            <option id="opt-female">Female</option>
+          </select>
+        </div>
+        <div>
+          <label id="lbl-blood">Blood Type</label>
+          <select id="sel-blood" required>
+            <option value="" id="opt-blood-default">Select Blood Type</option>
+            <option>A+</option><option>A-</option>
+            <option>B+</option><option>B-</option>
+            <option>AB+</option><option>AB-</option>
+            <option>O+</option><option>O-</option>
+          </select>
+        </div>
+        <div>
+          <label id="lbl-city">City</label>
+          <select id="sel-city" required>
+            <option value="" disabled selected id="opt-city-default">Select city</option>
+            <option>Cairo</option><option>Alexandria</option>
+            <option>Giza</option><option>Luxor</option>
+            <option>Aswan</option><option>Minya</option>
+            <option>Mansoura</option><option>Tanta</option>
+            <option>Zagazig</option><option>Other</option>
+          </select>
+        </div>
+        <div>
+          <label id="lbl-phone">Phone</label>
+          <input type="tel" id="inp-phone" placeholder="Enter your phone number" required />
+        </div>
+        <div>
+          <label id="lbl-date">Last Donation Date</label>
+          <input type="date" id="inp-date" required />
+        </div>
+        <div>
+          <label id="lbl-avail">Availability</label>
+          <div class="radio-group">
+            <label class="radio-label"><input type="radio" name="availability" value="anytime" checked /> <span id="r-anytime">Anytime</span></label>
+            <label class="radio-label"><input type="radio" name="availability" value="weekdays" />       <span id="r-weekdays">Weekdays</span></label>
+            <label class="radio-label"><input type="radio" name="availability" value="weekends" />       <span id="r-weekends">Weekends</span></label>
+            <label class="radio-label"><input type="radio" name="availability" value="emergency" />      <span id="r-emergency">Emergency only</span></label>
+          </div>
+        </div>
+        <button type="submit" class="submit-btn" id="submit-btn">Register as Donor 🩸</button>
+        <p class="form-note" id="form-note">By registering, you agree to be contacted when a matching patient is in need. Blood Bank does not share your data with third parties.</p>
+      </div>
+    </div>
+  </section>
+ <button onclick="toggleLang()" id="lang-btn"class="lang-floating">
+        عربي
+      </button><script src="java.js"></script>
+
+</body>   
+
+</html>
